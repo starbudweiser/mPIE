@@ -46,6 +46,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         updates.configure(repo: "mPIE", lang: { Bundle.main.preferredLocalizations.first ?? "en" })
         updates.autoCheck = { Prefs.shared.autoUpdate }
+        updates.autoInstall = { Prefs.shared.autoUpdate }
+        updates.canInstall = { !NSApp.isActive }   // pas de relance pendant qu'on se sert de l'appli
         updates.start()
 
         let args = CommandLine.arguments
