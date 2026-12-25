@@ -134,8 +134,8 @@ d.add(title(("Contrôleur", "Controller"), ("Jeux fournis", "Built-in sets")) +
 d.add(title(("Réglages", "Settings"), ("Musique et mises à jour", "Music and updates")) +
       shot("reglages-music", ("Automatique : le lecteur ouvert, de préférence celui qui joue.", "Automatic: the open player, preferably the one playing."), width="112mm") +
       shot("reglages-updates", ("La case des mises à jour et la recherche manuelle.", "The update checkbox and the manual check."), width="112mm") +
-      note(("mPIE interroge les versions publiées sur GitHub au plus une fois par jour et propose la nouvelle dans une fenêtre. Décocher la case arrête cette recherche.",
-            "mPIE looks at the releases published on GitHub at most once a day and offers a new one in a window. Unticking the box stops that check.")),
+      note(("Recherche sur GitHub au plus une fois par jour. Case cochée, la nouvelle version s'installe quand mPIE n'est pas au premier plan et l'appli se relance sans prendre le focus ; sinon une fenêtre la propose. Décocher la case arrête la recherche.",
+            "GitHub is checked at most once a day. With the box ticked, a new version installs when mPIE is not in the foreground and the app relaunches without taking focus; otherwise a window offers it. Unticking the box stops the check.")),
       ("Réglages", "Settings"))
 
 d.chapter("4", ("Dépannage et données", "Troubleshooting and data"))

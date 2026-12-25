@@ -94,7 +94,7 @@ Ajoutez des éléments avec « Ajouter… » ou par glisser-déposer. Les flèch
 
 ### Musique et mises à jour
 
-Le lecteur piloté est Automatique (le lecteur ouvert, de préférence celui qui joue), Musique ou Spotify. mPIE interroge les versions publiées sur GitHub au plus une fois par jour et propose la nouvelle dans une fenêtre ; la case de l'onglet Mises à jour arrête cette recherche.
+Le lecteur piloté est Automatique (le lecteur ouvert, de préférence celui qui joue), Musique ou Spotify. mPIE interroge les versions publiées sur GitHub au plus une fois par jour. Case de l'onglet Mises à jour cochée, la nouvelle version s'installe toute seule quand l'appli n'est pas au premier plan, puis mPIE se relance sans prendre le focus ; si vous êtes en train de vous en servir, elle vous est proposée dans une fenêtre. Décocher la case arrête la recherche.
 
 ## Dépannage
 

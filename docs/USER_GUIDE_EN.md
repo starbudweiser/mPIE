@@ -94,7 +94,7 @@ Up to 12 actions per set, each with a name and a shortcut. “Add an app…” c
 
 ### Music and updates
 
-The controlled player is Automatic (the open player, preferably the one playing), Music or Spotify. mPIE looks at the releases published on GitHub at most once a day and offers a new one in a window. The checkbox in the Updates tab stops that check.
+The controlled player is Automatic (the open player, preferably the one playing), Music or Spotify. mPIE looks at the releases published on GitHub at most once a day. With the box in the Updates tab ticked, a new version installs by itself when the app is not in the foreground, and mPIE relaunches without taking focus; if you are using it, the version is offered in a window. Unticking the box stops the check.
 
 ## Troubleshooting
 
