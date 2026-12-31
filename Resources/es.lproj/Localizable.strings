@@ -8,8 +8,8 @@
 "controller.access" = "Permiso";
 "controller.access.ask" = "Permitir";
 "controller.access.hint" = "No se lee nada: mPIE solo envía los atajos que eliges.";
-"controller.access.no" = "Accesibilidad no permitida: el controlador aún no puede enviar atajos.";
-"controller.access.ok" = "Accesibilidad permitida: el controlador puede enviar atajos.";
+"controller.access.no" = "Control del Mac no permitido: el controlador aún no puede enviar atajos.";
+"controller.access.ok" = "Control del Mac permitido: el controlador puede enviar atajos.";
 "controller.actions" = "Acciones (%d / %d)";
 "controller.addaction" = "AÑADIR UNA ACCIÓN";
 "controller.addapp" = "Añadir una app…";
@@ -17,7 +17,7 @@
 "controller.count" = "%d acciones";
 "controller.deleteaction" = "Eliminar la acción";
 "controller.label.placeholder" = "Nombre de la acción";
-"controller.needs.access" = "Accesibilidad requerida";
+"controller.needs.access" = "Permiso necesario";
 "controller.remove" = "Quitar este conjunto";
 "controller.reset" = "Restablecer este conjunto";
 "controller.set" = "Conjunto de atajos";
@@ -227,7 +227,7 @@
 "update.check" = "Buscar actualizaciones…";
 "update.install" = "Instalar la versión %@…";
 "update.installing" = "Actualizando…";
-"welcome.access" = "Accesibilidad";
+"welcome.access" = "Control del Mac";
 "welcome.access.text" = "Para el controlador: enviar los atajos de otras apps.";
 "welcome.authorize" = "Permitir";
 "welcome.automation" = "Automatización";
@@ -245,3 +245,4 @@
 "welcome.window" = "Bienvenido";
 
 "about.collection" = "Forma parte del DESKTOP MAC TOOLKIT";
+"access.why" = "mPIE lo usa para enviar los atajos del controlador a la app en primer plano.";

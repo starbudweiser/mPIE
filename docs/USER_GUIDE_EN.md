@@ -12,10 +12,21 @@ mPIE is a ring menu that opens under the pointer. Use it to launch apps, get bac
 
 The welcome window sets up a starter launcher with the basic apps on your Mac.
 
-- **Accessibility**: needed by the Controller. Click “Allow”.
+- **Control of the Mac**: needed by the Controller. Click “Allow”.
 - **Automation**: macOS asks for it the first time you use the remote.
 
 Finish with “Start”.
+
+### Allow control of the Mac
+
+On macOS 27.3 or later, a small panel shows the steps. Click “Open System Settings”: the “System & App Protection Override” pane opens and the panel stays beside it.
+
+1. Click +, then mPIE under “Recently Requested”.
+2. Choose “Override System Protections”. “Choose Apps” is not enough: the Controller would send no shortcut.
+3. Accept each red warning, then click “Allow System & App Protection Override”.
+4. Enter your password if macOS asks for it.
+
+Before macOS 27.3, turn mPIE on in System Settings > Privacy & Security > Accessibility. A permission given before updating to macOS 27.3 stays valid.
 
 ## Opening the menu
 
@@ -45,7 +56,7 @@ Running apps, most recently used first, 16 at most. Icons near the pointer grow 
 
 ### Controller
 
-Each slice sends a shortcut to the app you were using. Sets are included for Finder, Safari, Chrome, Mail, Notes, Terminal, DaVinci Resolve, Blender, Xcode and VS Code, plus a generic set for other apps. Nothing is sent without the Accessibility permission.
+Each slice sends a shortcut to the app you were using. Sets are included for Finder, Safari, Chrome, Mail, Notes, Terminal, DaVinci Resolve, Blender, Xcode and VS Code, plus a generic set for other apps. Nothing is sent without permission to control the Mac.
 
 ![Controller on the Finder](img/menu-controller-en.png)
 
@@ -100,7 +111,7 @@ The controlled player is Automatic (the open player, preferably the one playing)
 
 | Problem | Check |
 | --- | --- |
-| The Controller does nothing | System Settings > Privacy & Security > Accessibility: mPIE enabled |
+| The Controller does nothing | See “Allow control of the Mac” |
 | The remote does nothing | Privacy & Security > Automation |
 | The mouse opens nothing | Trigger tab: the button number should show when you press it |
 | The icon is gone | Relaunch mPIE from the Finder |

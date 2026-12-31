@@ -8,8 +8,8 @@
 "controller.access" = "Permission";
 "controller.access.ask" = "Allow";
 "controller.access.hint" = "Nothing is read: mPIE only sends the shortcuts you choose.";
-"controller.access.no" = "Accessibility not allowed: the Controller cannot send shortcuts yet.";
-"controller.access.ok" = "Accessibility allowed: the Controller can send shortcuts.";
+"controller.access.no" = "Control of the Mac not allowed: the Controller cannot send shortcuts yet.";
+"controller.access.ok" = "Control of the Mac allowed: the Controller can send shortcuts.";
 "controller.actions" = "Actions (%d / %d)";
 "controller.addaction" = "ADD AN ACTION";
 "controller.addapp" = "Add an app…";
@@ -17,7 +17,7 @@
 "controller.count" = "%d actions";
 "controller.deleteaction" = "Delete the action";
 "controller.label.placeholder" = "Action name";
-"controller.needs.access" = "Accessibility required";
+"controller.needs.access" = "Permission required";
 "controller.remove" = "Remove this set";
 "controller.reset" = "Restore this set";
 "controller.set" = "Shortcut set";
@@ -227,7 +227,7 @@
 "update.check" = "Check for updates…";
 "update.install" = "Install version %@…";
 "update.installing" = "Updating…";
-"welcome.access" = "Accessibility";
+"welcome.access" = "Control of the Mac";
 "welcome.access.text" = "For the Controller: sending other apps' shortcuts.";
 "welcome.authorize" = "Allow";
 "welcome.automation" = "Automation";
@@ -245,3 +245,4 @@
 "welcome.window" = "Welcome";
 
 "about.collection" = "Part of the DESKTOP MAC TOOLKIT";
+"access.why" = "mPIE uses it to send the Controller's shortcuts to the front app.";

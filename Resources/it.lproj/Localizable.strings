@@ -8,8 +8,8 @@
 "controller.access" = "Autorizzazione";
 "controller.access.ask" = "Consenti";
 "controller.access.hint" = "Non viene letto nulla: mPIE invia solo le scorciatoie che scegli.";
-"controller.access.no" = "Accessibilità non consentita: il controller non può ancora inviare scorciatoie.";
-"controller.access.ok" = "Accessibilità consentita: il controller può inviare scorciatoie.";
+"controller.access.no" = "Controllo del Mac non consentito: il controller non può ancora inviare scorciatoie.";
+"controller.access.ok" = "Controllo del Mac consentito: il controller può inviare scorciatoie.";
 "controller.actions" = "Azioni (%d / %d)";
 "controller.addaction" = "AGGIUNGI UN'AZIONE";
 "controller.addapp" = "Aggiungi un'app…";
@@ -17,7 +17,7 @@
 "controller.count" = "%d azioni";
 "controller.deleteaction" = "Elimina l'azione";
 "controller.label.placeholder" = "Nome dell'azione";
-"controller.needs.access" = "Accessibilità richiesta";
+"controller.needs.access" = "Autorizzazione richiesta";
 "controller.remove" = "Rimuovi questo set";
 "controller.reset" = "Ripristina questo set";
 "controller.set" = "Set di scorciatoie";
@@ -227,7 +227,7 @@
 "update.check" = "Cerca aggiornamenti…";
 "update.install" = "Installa la versione %@…";
 "update.installing" = "Aggiornamento in corso…";
-"welcome.access" = "Accessibilità";
+"welcome.access" = "Controllo del Mac";
 "welcome.access.text" = "Per il controller: inviare le scorciatoie delle altre app.";
 "welcome.authorize" = "Consenti";
 "welcome.automation" = "Automazione";
@@ -245,3 +245,4 @@
 "welcome.window" = "Benvenuto";
 
 "about.collection" = "Fa parte del DESKTOP MAC TOOLKIT";
+"access.why" = "mPIE lo usa per inviare le scorciatoie del controller all'app in primo piano.";

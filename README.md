@@ -35,7 +35,7 @@ DEV=1 ./build_app.sh      # builds "mPIE DEV.app" (separate bundle id and data),
 swift test
 ```
 
-macOS 14 or later. The Controller needs the Accessibility permission; the music remote asks for Automation the first time.
+macOS 14 or later. The Controller needs permission to control the Mac (System & App Protection Override on macOS 27.3 or later, Accessibility before; mPIE shows the steps). The music remote asks for Automation the first time.
 
 ## Support / Soutenir
 

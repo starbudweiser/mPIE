@@ -14,8 +14,8 @@ d.opener("1", ("Démarrer", "Getting started"),
 
 d.add(title(("Démarrage", "Getting started"), ("Premier lancement", "First launch")) +
       shot_side("accueil",
-                "<p>mPIE n'a pas d'icône dans le Dock : il vit dans la barre des menus.</p><p><b>Accessibilité</b> : nécessaire au Contrôleur pour envoyer des raccourcis aux autres applis. Cliquez sur « Autoriser ».</p><p><b>Automatisation</b> : macOS la demande au premier usage de la télécommande (Musique, Spotify).</p><p>Terminez avec « Commencer ».</p>",
-                "<p>mPIE has no Dock icon: it lives in the menu bar.</p><p><b>Accessibility</b>: the Controller needs it to send shortcuts to other apps. Click “Allow”.</p><p><b>Automation</b>: macOS asks for it the first time you use the remote (Music, Spotify).</p><p>Finish with “Start”.</p>",
+                "<p>mPIE n'a pas d'icône dans le Dock : il vit dans la barre des menus.</p><p><b>Contrôle du Mac</b> : nécessaire au Contrôleur pour envoyer des raccourcis aux autres applis. Cliquez sur « Autoriser » et suivez les étapes affichées.</p><p><b>Automatisation</b> : macOS la demande au premier usage de la télécommande (Musique, Spotify).</p><p>Terminez avec « Commencer ».</p>",
+                "<p>mPIE has no Dock icon: it lives in the menu bar.</p><p><b>Control of the Mac</b>: the Controller needs it to send shortcuts to other apps. Click “Allow” and follow the steps on screen.</p><p><b>Automation</b>: macOS asks for it the first time you use the remote (Music, Spotify).</p><p>Finish with “Start”.</p>",
                 width="66mm") +
       note(("Vous avez macOS 14 ou plus récent ? C'est tout ce qu'il faut.", "macOS 14 or later is all you need.")),
       ("Démarrage", "Getting started"))
@@ -55,8 +55,8 @@ d.add(title(("Lanceur", "Launcher"), ("Applis, dossiers, fichiers", "Apps, folde
 
 d.add(title(("Contrôleur", "Controller"), ("Les raccourcis de l'appli au premier plan", "Shortcuts for the frontmost app")) +
       shot_side("menu-controller",
-                "<p>Chaque part envoie un raccourci clavier à l'appli que vous utilisiez. Le centre montre son icône et le nombre d'actions.</p><p>Sans l'autorisation Accessibilité, rien n'est envoyé.</p>",
-                "<p>Each slice sends a keyboard shortcut to the app you were using. The center shows its icon and the number of actions.</p><p>Without the Accessibility permission, nothing is sent.</p>",
+                "<p>Chaque part envoie un raccourci clavier à l'appli que vous utilisiez. Le centre montre son icône et le nombre d'actions.</p><p>Sans l'autorisation de contrôler le Mac, rien n'est envoyé.</p>",
+                "<p>Each slice sends a keyboard shortcut to the app you were using. The center shows its icon and the number of actions.</p><p>Without permission to control the Mac, nothing is sent.</p>",
                 width="68mm") +
       h3(("Musique", "Music")) +
       shot_side("menu-music",
@@ -141,7 +141,7 @@ d.add(title(("Réglages", "Settings"), ("Musique et mises à jour", "Music and u
 d.chapter("4", ("Dépannage et données", "Troubleshooting and data"))
 d.add(title(("Dépannage", "Troubleshooting"), ("Si quelque chose coince", "If something goes wrong")) +
       table((["Problème", "À vérifier"], ["Problem", "Check"]),
-            [(["Le Contrôleur n'agit pas", "Réglages Système > Confidentialité et sécurité > Accessibilité : mPIE coché"], ["The Controller does nothing", "System Settings > Privacy & Security > Accessibility: mPIE enabled"]),
+            [(["Le Contrôleur n'agit pas", "Réglages de mPIE, page Contrôleur : cliquez sur « Autoriser »"], ["The Controller does nothing", "mPIE settings, Controller page: click “Allow”"]),
              (["La télécommande n'agit pas", "Confidentialité et sécurité > Automatisation : Musique ou Spotify autorisés"], ["The remote does nothing", "Privacy & Security > Automation: Music or Spotify allowed"]),
              (["La souris n'ouvre rien", "onglet Déclenchement : appuyez sur le bouton, son numéro doit s'afficher"], ["The mouse opens nothing", "Trigger tab: press the button, its number should appear"]),
              (["L'icône a disparu", "relancez mPIE depuis le Finder"], ["The icon is gone", "relaunch mPIE from the Finder"])]) +

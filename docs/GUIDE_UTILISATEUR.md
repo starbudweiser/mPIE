@@ -12,10 +12,21 @@ mPIE est un menu circulaire qui s'ouvre sous le pointeur. Il sert à lancer des 
 
 La fenêtre de bienvenue pose un lanceur de départ avec les applis de base de votre Mac.
 
-- **Accessibilité** : nécessaire au Contrôleur. Cliquez sur « Autoriser ».
+- **Contrôle du Mac** : nécessaire au Contrôleur. Cliquez sur « Autoriser ».
 - **Automatisation** : macOS la demande au premier usage de la télécommande.
 
 Terminez avec « Commencer ».
+
+### Autoriser le contrôle du Mac
+
+Avec macOS 27.3 ou plus récent, un petit panneau affiche les étapes. Cliquez sur « Ouvrir Réglages Système » : le volet « Ignorer les protections du système et des apps » s'ouvre et le panneau reste à côté.
+
+1. Cliquez sur +, puis sur mPIE sous « Demande récente ».
+2. Choisissez « Ignorer les protections système ». « Choisir des apps » ne suffit pas : le Contrôleur n'enverrait aucun raccourci.
+3. Validez chaque avertissement rouge, puis cliquez sur « Permettre d'ignorer les protections du système et des apps ».
+4. Entrez votre mot de passe si macOS le demande.
+
+Avant macOS 27.3, activez mPIE dans Réglages Système > Confidentialité et sécurité > Accessibilité. Une autorisation donnée avant la mise à jour vers macOS 27.3 reste valable.
 
 ## Ouvrir le menu
 
@@ -45,7 +56,7 @@ Les applis en cours, la plus récemment utilisée d'abord, 16 au plus. Les icôn
 
 ### Contrôleur
 
-Chaque part envoie un raccourci à l'appli que vous utilisiez. Des jeux sont fournis pour Finder, Safari, Chrome, Mail, Notes, Terminal, DaVinci Resolve, Blender, Xcode et VS Code, plus un jeu générique pour les autres applis. Sans l'autorisation Accessibilité, rien n'est envoyé.
+Chaque part envoie un raccourci à l'appli que vous utilisiez. Des jeux sont fournis pour Finder, Safari, Chrome, Mail, Notes, Terminal, DaVinci Resolve, Blender, Xcode et VS Code, plus un jeu générique pour les autres applis. Sans l'autorisation de contrôler le Mac, rien n'est envoyé.
 
 ![Contrôleur sur le Finder](img/menu-controller-fr.png)
 
@@ -100,7 +111,7 @@ Le lecteur piloté est Automatique (le lecteur ouvert, de préférence celui qui
 
 | Problème | À vérifier |
 | --- | --- |
-| Le Contrôleur n'agit pas | Réglages Système > Confidentialité et sécurité > Accessibilité : mPIE coché |
+| Le Contrôleur n'agit pas | Voir « Autoriser le contrôle du Mac » |
 | La télécommande n'agit pas | Confidentialité et sécurité > Automatisation |
 | La souris n'ouvre rien | Onglet Déclenchement : le numéro du bouton doit s'afficher quand vous appuyez |
 | L'icône a disparu | Relancez mPIE depuis le Finder |

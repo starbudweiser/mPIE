@@ -44,6 +44,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         mouse.start()
         applyPrefs()
 
+        SystemAccess.setUp(lang: { Bundle.main.preferredLocalizations.first ?? "en" }, why: [L("access.why")])
         updates.configure(repo: "mPIE", lang: { Bundle.main.preferredLocalizations.first ?? "en" })
         updates.autoCheck = { Prefs.shared.autoUpdate }
         updates.autoInstall = { Prefs.shared.autoUpdate }

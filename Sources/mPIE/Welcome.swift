@@ -19,7 +19,7 @@ struct WelcomeView: View {
                 step("welcome.access", "welcome.access.text") {
                     if trusted { Text(L("welcome.done")).socle(Socle.T.labelStrong).foregroundStyle(Socle.C.success) }
                     else {
-                        Button(L("welcome.authorize")) { KeySender.requestTrust() }
+                        Button(L("welcome.authorize")) { SystemAccess.request() }
                             .buttonStyle(SocleButtonStyle(.secondary, height: Socle.M.sizeControl)).fixedSize()
                     }
                 }

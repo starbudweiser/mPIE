@@ -51,7 +51,7 @@ d.add(title(("En bref", "At a glance"), ("Fiche technique", "Facts and limits"))
             [(["Version", "1.0.4 · licence MIT"], ["Version", "1.0.4 · MIT license"]),
              (["Système", "macOS 14 ou plus"], ["System", "macOS 14 or later"]),
              (["Langues", "français, anglais, espagnol, italien"], ["Languages", "French, English, Spanish, Italian"]),
-             (["Autorisations", "Accessibilité (Contrôleur), Automatisation (Musique, Spotify)"], ["Permissions", "Accessibility (Controller), Automation (Music, Spotify)"]),
+             (["Autorisations", "Contrôle du Mac (Contrôleur), Automatisation (Musique, Spotify)"], ["Permissions", "Control of the Mac (Controller), Automation (Music, Spotify)"]),
              (["Limites", "16 éléments par cercle, 12 actions par jeu de raccourcis"], ["Limits", "16 items per ring, 12 actions per shortcut set"])]) +
       h3(("Vie privée et origine", "Privacy and origin")) +
       bullets([("Seuls la recherche de mises à jour (GitHub) et la pochette Spotify passent par Internet.", "Only the update check (GitHub) and Spotify artwork go over the Internet."),

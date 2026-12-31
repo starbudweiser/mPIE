@@ -177,19 +177,13 @@ enum KeyMap {
     }
 }
 
-/// Envoi d'un raccourci à l'appli au premier plan (autorisation « Accessibilité » requise).
+/// Envoi d'un raccourci à l'appli au premier plan (accès complet au Mac requis : SystemAccess.swift).
 enum KeySender {
-    static var trusted: Bool { AXIsProcessTrusted() }
+    static var trusted: Bool { SystemAccess.isFull }
 
-    /// Demande l'autorisation (fenêtre du système) ; rend l'état actuel.
-    @discardableResult
-    static func requestTrust() -> Bool {
-        AXIsProcessTrustedWithOptions(["AXTrustedCheckOptionPrompt": true] as CFDictionary)
-    }
-
-    @discardableResult
+    @MainActor @discardableResult
     static func send(_ hotkey: Hotkey) -> Bool {
-        guard trusted else { requestTrust(); return false }
+        guard trusted else { SystemAccess.ask(); return false }
         let source = CGEventSource(stateID: .privateState)
         var flags = CGEventFlags()
         if hotkey.modifiers & Hotkey.command != 0 { flags.insert(.maskCommand) }

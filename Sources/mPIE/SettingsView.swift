@@ -357,7 +357,7 @@ struct SettingsView: View {
                             .foregroundStyle(trusted ? Socle.C.success : Socle.C.warning).fixedSize(horizontal: false, vertical: true)
                         Spacer(minLength: 0)
                         if !trusted {
-                            Button(L("controller.access.ask")) { KeySender.requestTrust() }
+                            Button(L("controller.access.ask")) { SystemAccess.request() }
                                 .buttonStyle(SocleButtonStyle(.primary, height: Socle.M.sizeControl)).fixedSize()
                         }
                     }

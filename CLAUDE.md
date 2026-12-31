@@ -10,7 +10,7 @@ Contrôleur (raccourcis des autres applis) et Musique (Apple Musique et Spotify)
 - Cœur testable (`Sources/mPIECore`) : `PieGeometry` (part visée), `LauncherStore`, `ControlStore` + `ControlDefaults` (jeux de raccourcis fournis),
   `MusicScripts`, `Presets` (lanceurs de départ, profils de déclenchement), modèles.
 - Application : `PieController` (panneau sans bord non activant, visée à 90 Hz sur `NSEvent.mouseLocation`, moniteurs clavier/souris/molette),
-  `PieViews` (SwiftUI), `Keys` (Carbon : appui ET relâchement ; souris : bouton milieu/4/5 ; `KeySender` en `CGEvent`, autorisation Accessibilité),
+  `PieViews` (SwiftUI), `Keys` (Carbon : appui ET relâchement ; souris : bouton milieu/4/5 ; `KeySender` en `CGEvent`, accès complet au Mac par `SystemAccess`, module commun),
   `MusicRemote` (osascript hors fil principal, jamais lancé si le lecteur est fermé), `AppTracker`, `SettingsView` (7 onglets), `Welcome`, `About`.
 - Animations (relevées image par image, 30 images/s, sur les 4 boucles de la page et sur l'aperçu App Store de Pieoneer ; design Socle plat : ni ombre ni dégradé) :
   ouverture = un anneau fin plus grand de 7 % se resserre sur le centre (ease-out cubique 0,2 s) pendant que les icônes se dévoilent une à une, dans le sens horaire
